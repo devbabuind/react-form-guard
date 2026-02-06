@@ -1,0 +1,47 @@
+{
+  "name": "react-form-guard",
+  "version": "0.1.0",
+  "description": "A React hook to prevent users from losing unsaved form data.",
+  "keywords": ["react", "hook", "form", "unsaved", "guard", "beforeunload"],
+  "homepage": "https://github.com/devbabuind/react-form-guard#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devbabuind/react-form-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/devbabuind/react-form-guard/issues"
+  },
+  "license": "MIT",
+  "author": "devloperbabu@gmail.com",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "react": "^19.0.0",
+    "typescript": "^5.5.4",
+    "tsup": "^8.2.4"
+  }
+}
