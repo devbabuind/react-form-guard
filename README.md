@@ -53,6 +53,12 @@ useFormGuard(options?: {
 
 - This hook uses the browser `beforeunload` event. For SPA route changes, you should also add a router-level guard (React Router, Next.js, etc.) if needed.
 
+## Storybook
+
+```bash
+npm run storybook
+```
+
 ## License
 
 MIT
